@@ -235,6 +235,16 @@ interface OnboardingSlideData {
 - **`slideUp`** - Slide up from bottom
 - **`scaleIn`** - Scale in with spring animation
 
+## Local iOS Development
+
+Launch the example app from the repository root:
+
+```bash
+npm run example:ios
+```
+
+The command installs the example dependencies, builds the native Expo app, and opens it in an iOS Simulator. The example resolves this repository's `src` directory directly, so source changes update through Fast Refresh without publishing or rebuilding the library package.
+
 ## License
 
 MIT © Binb1

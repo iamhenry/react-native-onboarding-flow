@@ -15,8 +15,7 @@ let _ResizeMode: any;
 function getExpoAV() {
   if (!_Video) {
     try {
-      const expoAv = ['expo', 'av'].join('-');
-      const av = require(expoAv);
+      const av = require('expo-av');
       _Video = av.Video;
       _ResizeMode = av.ResizeMode;
     } catch (e) {

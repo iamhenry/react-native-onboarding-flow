@@ -6,7 +6,8 @@
   "types": "lib/index.d.ts",
   "scripts": {
     "build": "tsc",
-    "test": "jest"
+    "test": "jest",
+    "example:ios": "npm --prefix example install && npm --prefix example run ios"
   },
   "keywords": [
     "react-native",
